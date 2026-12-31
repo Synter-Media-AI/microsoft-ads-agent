@@ -27,7 +27,7 @@ The other secret: you can import your entire Google Ads account into Microsoft A
 
 ### Amp / Cursor / VS Code (Copilot)
 
-1. **Get a free API key** at [syntermedia.ai/developer](https://syntermedia.ai/developer)
+1. **Get a free API key** at [synterai.com/developer](https://synterai.com/developer)
 2. **Set the key:**
    ```bash
    export SYNTER_API_KEY=syn_your_key_here
@@ -219,4 +219,4 @@ There's no official minimum, but $15-25/day per campaign gives the algorithm eno
 
 MIT — see [LICENSE](LICENSE) for details.
 
-Built by [Synter](https://syntermedia.ai) · [Get API Key](https://syntermedia.ai/developer) · [Documentation](https://syntermedia.ai/docs)
+Built by [Synter](https://synterai.com) · [Get API Key](https://synterai.com/developer) · [Documentation](https://synterai.com/docs)
